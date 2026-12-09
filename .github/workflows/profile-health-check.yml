@@ -1,0 +1,31 @@
+name: Profile README health check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/scripts/check_profile.py"
+      - ".github/workflows/profile-health-check.yml"
+  schedule:
+    # Daily at 09:00 India Standard Time (03:30 UTC).
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Validate profile README
+        run: python .github/scripts/check_profile.py

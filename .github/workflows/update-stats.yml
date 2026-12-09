@@ -1,0 +1,39 @@
+name: Update coding statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Weekly on Sunday at 09:30 IST (04:00 UTC). Commits ONLY when real metrics change.
+    - cron: "0 4 * * 0"
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh genuine GitHub & LeetCode statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/update_stats.py
+
+      - name: Commit only if real stats changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No stat changes; skipping commit."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: refresh public GitHub and LeetCode stats"
+            git push
+          fi
