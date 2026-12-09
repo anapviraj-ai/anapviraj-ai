@@ -14,7 +14,7 @@ I am an undergraduate engineering student in **Artificial Intelligence and Data 
 - **Education:** B.E. / B.Tech in Artificial Intelligence & Data Science
 - **Core Foundations:** Mathematics, C (academic fundamentals), Python (basic, actively improving)
 - **Current Focus:** Data Structures & Algorithms, Competitive Programming, AI/ML fundamentals, and GATE DA preparation
-- **Long-Term Goals:** Build a credible engineering portfolio, become placement-ready for software roles, and target top IITs for higher studies
+- **Long-Term Goals:** Build a credible engineering portfolio, become placement-ready for software roles
 
 ---
 
