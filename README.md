@@ -63,7 +63,7 @@ I maintain separate, topic-organized repositories for coding platforms so each s
 | Metric | Value | Source |
 |---|---|---|
 | **GitHub Public Repositories** | 9 | [GitHub API](https://api.github.com/users/anapviraj-ai) |
-| **LeetCode Solved (`Vrj_07`)** | 1 (Easy: 1, Medium: 0, Hard: 0) | [LeetCode Profile](https://leetcode.com/u/Vrj_07/) |
+| **LeetCode Solved (`Vrj_07`)** | 3 (Easy: 1, Medium: 2, Hard: 0) | [LeetCode Profile](https://leetcode.com/u/Vrj_07/) |
 | **Primary Languages** | Python, TypeScript, C | Public Repositories |
 <!-- STATS:END -->
 
