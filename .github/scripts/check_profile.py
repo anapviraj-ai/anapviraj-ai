@@ -6,12 +6,17 @@ import sys
 
 REQUIRED_SECTIONS = [
     "## About Me",
-    "## Technical Stack & Learning Focus",
-    "## Project Showcase",
-    "## Coding Practice & Problem Solving",
-    "## Coding Statistics",
-    "## Current Goals",
-    "## Connect",
+    "## Tech Stack",
+    "## Coding Profiles",
+    "## GitHub Statistics",
+    "## Current Learning",
+    "## Projects",
+]
+
+REQUIRED_LINKS = [
+    "https://github.com/anapviraj-ai",
+    "https://leetcode.com/u/Vrj_07/",
+    "https://www.hackerrank.com/profile/anapviraj",
 ]
 
 DISALLOWED_PATTERNS = [
@@ -40,9 +45,10 @@ def main() -> int:
             print(f" - {section}")
         return 1
 
-    if "https://leetcode.com/u/Vrj_07/" not in content:
-        print("ERROR: Expected LeetCode profile URL (https://leetcode.com/u/Vrj_07/) not found.")
-        return 1
+    for url in REQUIRED_LINKS:
+        if url not in content:
+            print(f"ERROR: Expected profile URL not found: {url}")
+            return 1
 
     for pattern in DISALLOWED_PATTERNS:
         if re.search(pattern, content):
