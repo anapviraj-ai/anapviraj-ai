@@ -16,9 +16,8 @@ Undergraduate engineering student building strong foundations in **Mathematics, 
 
 - **Education:** Engineering in **Artificial Intelligence & Data Science**
 - **Foundations:** Strong in **Mathematics**, with **C** (academic fundamentals) and **Python** (basic, actively growing)
-- **Focus:** Data Structures & Algorithms, Software Development, AI/ML, and **GATE DA** preparation
-- **Goal:** Build a credible engineering portfolio, become placement-ready, and target top IITs for higher studies
-
+- **Focus:** Data Structures & Algorithms, Software Development, AI/ML
+- **Goal:** Build a credible engineering portfolio, become placement-ready
 ---
 
 ## Tech Stack
