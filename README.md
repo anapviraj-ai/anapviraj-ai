@@ -1,8 +1,12 @@
 <div align="center">
 
-![Viraj Anap — AI & Data Science Engineering | DSA & Software Development](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e293b&height=180&section=header&text=Viraj%20Anap&fontSize=42&fontColor=f8fafc&desc=AI%20%26%20Data%20Science%20Engineering%20%7C%20DSA%20%26%20Software%20Development&descSize=16&descAlignY=68&descColor=94a3b8)
+![Viraj Anap — AI & Data Science Engineering | DSA & Software Development](https://raw.githubusercontent.com/anapviraj-ai/anapviraj-ai/main/.github/assets/hero-banner.svg)
+
+<br/>
 
 Undergraduate engineering student building strong foundations in **Mathematics, C, Python, Data Structures & Algorithms, and AI/ML**.
+
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-anapviraj--ai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anapviraj-ai)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Vrj__07-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Vrj_07/)
@@ -18,15 +22,24 @@ Undergraduate engineering student building strong foundations in **Mathematics, 
 - **Foundations:** Strong in **Mathematics**, with **C** (academic fundamentals) and **Python** (basic, actively growing)
 - **Focus:** Data Structures & Algorithms, Software Development, AI/ML
 - **Goal:** Build a credible engineering portfolio, become placement-ready
+
 ---
 
 ## Tech Stack
 
-| Category | Technologies |
+<div align="center">
+
+[![Tech Stack Icons](https://skillicons.dev/icons?i=c,py,ts,nextjs,react,prisma,git,github,githubactions&theme=dark)](https://github.com/anapviraj-ai?tab=repositories)
+
+</div>
+
+<br/>
+
+| Layer | Technologies |
 |---|---|
-| **Core Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Project Exposure** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
-| **Tools & Automation** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Core Languages** | **C** (academic fundamentals), **Python** (basic, actively improving) |
+| **Project Stack** | **TypeScript**, **Next.js**, **React**, **Prisma** *(used in web & AI projects)* |
+| **Workflow & DevOps** | **Git**, **GitHub**, **GitHub Actions** |
 
 ---
 
@@ -70,8 +83,8 @@ Undergraduate engineering student building strong foundations in **Mathematics, 
 
 - **Data Structures & Algorithms** — Topic-wise problem solving in C and Python
 - **Python Programming** — Writing clean, testable, well-documented code
-- **AI & Machine Learning** — Foundations for engineering projects and **GATE DA**
-- **Software Engineering** — Git workflows, CI/CD with GitHub Actions, and project architecture
+- **AI & Machine Learning** — Core mathematical and ML foundations for projects
+- **Software Engineering** — Git workflows, CI/CD with GitHub Actions, and clean documentation
 
 ---
 
