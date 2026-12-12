@@ -18,10 +18,14 @@ Undergraduate engineering student building strong foundations in **Mathematics, 
 
 ## About Me
 
+<img align="right" width="300" alt="Animated coding illustration" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjd1Ym5vaTF0MW1vN3JxMXo2Zm9lZzZtOWdwaGVjM3I1MWN4dnQ1NyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0HlNaQ6gWfllcjDO/giphy.gif" />
+
 - **Education:** Engineering in **Artificial Intelligence & Data Science**
 - **Foundations:** Strong in **Mathematics**, with **C** (academic fundamentals) and **Python** (basic, actively growing)
 - **Focus:** Data Structures & Algorithms, Software Development, AI/ML
 - **Goal:** Build a credible engineering portfolio, become placement-ready
+
+<br clear="right"/>
 
 ---
 
@@ -96,6 +100,16 @@ Undergraduate engineering student building strong foundations in **Mathematics, 
 | **SmartConnect (SkillSetu)** | Multi-role platform connecting students, academia, and industry for skill-gap analysis and career readiness. | TypeScript, Next.js, Prisma, SQLite | [`SmartConnect`](https://github.com/anapviraj-ai/SmartConnect) |
 | **SnapCut AI (`spark-cut-io`)** | In-browser AI background removal platform with client-side ONNX WebAssembly inference and zero permanent storage. | TypeScript, React, Vite, ONNX WASM | [`spark-cut-io`](https://github.com/anapviraj-ai/spark-cut-io) |
 | **DSA in C** | Academic Data Structures & Algorithms implementations covering searching, sorting, hashing, and core structures. | C | [`DSA.c`](https://github.com/anapviraj-ai/DSA.c) |
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/anapviraj-ai/anapviraj-ai/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation for anapviraj-ai" />
+
+</div>
 
 ---
 
