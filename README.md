@@ -77,7 +77,7 @@ Undergraduate engineering student building strong foundations in **Mathematics, 
 | Metric | Value | Source |
 |---|---|---|
 | **GitHub Public Repositories** | 9 | [GitHub API](https://api.github.com/users/anapviraj-ai) |
-| **LeetCode Solved (`Vrj_07`)** | 20 (Easy: 4, Medium: 13, Hard: 3) | [LeetCode Profile](https://leetcode.com/u/Vrj_07/) |
+| **LeetCode Solved (`Vrj_07`)** | 27 (Easy: 6, Medium: 16, Hard: 5) | [LeetCode Profile](https://leetcode.com/u/Vrj_07/) |
 | **Primary Languages** | Python, TypeScript, C | Public Repositories |
 <!-- STATS:END -->
 
